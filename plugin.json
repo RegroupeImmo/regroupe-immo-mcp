@@ -1,0 +1,7 @@
+{
+  "name": "regroupe-immo",
+  "version": "1.0.0",
+  "description": "Toutes les annonces immobilières à vendre en France, à un seul endroit : portails, agences, notaires et particuliers. Cherchez par commune, département, région ou autour d'un lieu avec les filtres de la web app (type de bien, prix, surface, pièces, DPE), ouvrez une annonce (adresse retrouvée, quartier, risques, historique des prix, sites qui la publient), consultez le marché d'une commune et ses ventes enregistrées (DVF), gérez vos recherches, alertes et favoris. Connexion avec votre compte Regroupe Immo.",
+  "author": { "name": "Regroupe Labs", "url": "https://regroupe-immo.fr" },
+  "homepage": "https://dev.regroupe-immo.fr/mcp"
+}

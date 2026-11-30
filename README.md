@@ -13,8 +13,8 @@ grands portails, réseaux et sites d'agences, notaires, ventes aux enchères et 
 d'annonces venues de plus de 10 000 sites, avec l'historique des prix, l'adresse retrouvée, les ventes DVF voisines,
 le marché de la commune et le quartier.
 
-Le serveur MCP (Model Context Protocol) branche votre compte Regroupe Immo sur Claude, ChatGPT, Claude Code ou tout
-autre assistant compatible. Demandez en langage naturel : l'assistant cherche dans toutes les annonces, compare les
+Le serveur MCP (Model Context Protocol) branche votre compte Regroupe Immo sur Claude, ChatGPT, Perplexity, Claude Code
+ou tout autre assistant compatible. Demandez en langage naturel : l'assistant cherche dans toutes les annonces, compare les
 biens, lit les ventes DVF et le marché d'une commune, et gère vos recherches enregistrées, vos alertes et vos favoris,
 avec votre compte.
 
@@ -66,6 +66,20 @@ l'adresse du serveur fonctionne aussi.
 4. Connectez-vous à Regroupe Immo et autorisez l'accès.
 
 La disponibilité des connecteurs personnalisés dépend de votre offre ChatGPT, et les libellés peuvent changer.
+
+### Perplexity
+
+Tous les comptes, gratuit compris :
+
+1. Ouvrez Plugins dans la barre latérale (`perplexity.ai/computer/plugins`).
+2. Choisissez « Ajouter un élément personnalisé », puis « Importer un plugin depuis GitHub », et collez l'adresse de ce
+   dépôt : `https://github.com/RegroupeImmo/regroupe-immo-mcp`.
+3. Connectez-vous à Regroupe Immo et autorisez l'accès.
+4. Dans Computer, tapez `/` et choisissez Regroupe Immo.
+
+Le plugin tient en deux fichiers à la racine de ce dépôt : `plugin.json` (nom et description) et `mcp.json` (adresse
+du serveur). Avec une offre Pro, Max ou Enterprise, vous pouvez aussi choisir « Ajouter un connecteur MCP », Remote,
+adresse `https://mcp.regroupe-immo.fr`, authentification OAuth.
 
 ### Claude Code
 
