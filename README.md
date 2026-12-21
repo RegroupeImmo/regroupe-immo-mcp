@@ -60,12 +60,20 @@ l'adresse du serveur fonctionne aussi.
 
 ### ChatGPT
 
-1. Ouvrez les Paramètres, puis Applications et connecteurs.
-2. Dans les paramètres avancés, activez le mode développeur.
-3. Choisissez Créer : nom « Regroupe Immo », adresse `https://mcp.regroupe-immo.fr`, authentification OAuth.
-4. Connectez-vous à Regroupe Immo et autorisez l'accès.
+Regroupe Immo est dans l'annuaire des plugins de ChatGPT, le même sur chatgpt.com, l'application de bureau, le
+téléphone et Codex :
 
-La disponibilité des connecteurs personnalisés dépend de votre offre ChatGPT, et les libellés peuvent changer.
+1. Ouvrez la [fiche Regroupe Immo de l'annuaire](https://chatgpt.com/plugins/plugin_asdk_app_6b095efa35388191af56b6801c5532b8),
+   ou cherchez « Regroupe Immo » dans la page Plugins de ChatGPT (barre latérale).
+2. Installez le plugin, puis choisissez « Connecter » : une page Regroupe Immo s'ouvre. Connectez-vous si besoin, puis
+   autorisez l'accès.
+3. Dans une conversation, tapez `@` et choisissez Regroupe Immo (ou ouvrez le bouton « + » et cherchez son nom).
+
+Dans Codex, une fois le plugin installé, ouvrez Sources dans une tâche, choisissez d'utiliser des plugins, puis Regroupe
+Immo. L'accès aux plugins dépend de votre offre ChatGPT, de votre espace de travail et de votre pays ; dans un espace
+Business ou Enterprise, un administrateur peut devoir l'autoriser. Sans accès à l'annuaire, « Ajouter un serveur MCP
+personnalisé » (bouton « + » de la page Plugins) avec l'adresse `https://mcp.regroupe-immo.fr` et l'authentification
+OAuth fonctionne aussi. Les libellés des menus peuvent varier selon la version de l'application.
 
 ### Perplexity
 
@@ -180,11 +188,14 @@ version du moteur.
 
 ## Dépannage
 
-1. **L'assistant répond sans passer par Regroupe Immo.** Citez-le dans votre demande : « Avec Regroupe Immo, … ».
+1. **L'assistant répond sans passer par Regroupe Immo.** Citez-le dans votre demande : « Avec Regroupe Immo, … ». Dans
+   ChatGPT, mentionnez-le avec `@` : sans cela, il cherche souvent sur le web.
 2. **Regroupe Immo n'apparaît pas dans la conversation.** Dans Claude, ouvrez le menu des outils (bouton « + ») sous la
-   zone de saisie : Regroupe Immo doit y être activé.
+   zone de saisie : Regroupe Immo doit y être activé. Dans ChatGPT, tapez `@` puis Regroupe Immo : s'il ne s'affiche pas,
+   installez d'abord le plugin depuis la page Plugins.
 3. **L'assistant dit qu'il n'a pas accès à votre compte.** Dans Claude : Paramètres, Connecteurs, Regroupe Immo,
-   Déconnecter puis Connecter. Ailleurs, retirez le serveur puis ajoutez-le de nouveau.
+   Déconnecter puis Connecter. Dans ChatGPT : Paramètres, Plugins, Regroupe Immo, puis reconnectez votre compte.
+   Ailleurs, retirez le serveur puis ajoutez-le de nouveau.
 4. **Une réponse « réservé à Pro » ou « limite du jour atteinte ».** L'assistant a les droits de votre compte : voir
    [Compte](#compte).
 
@@ -196,5 +207,6 @@ Toujours bloqué ? Écrivez à contact@regroupe-immo.fr en précisant l'assistan
 - Guide MCP : https://dev.regroupe-immo.fr/mcp
 - Portail développeurs (API publique) : https://dev.regroupe-immo.fr
 - Annuaire des connecteurs de Claude : https://claude.ai/directory/connectors/regroupe-immo
+- Annuaire des plugins de ChatGPT et de Codex : https://chatgpt.com/plugins/plugin_asdk_app_6b095efa35388191af56b6801c5532b8
 - Offres : https://regroupe-immo.fr/tarifs
 - Contact : contact@regroupe-immo.fr
